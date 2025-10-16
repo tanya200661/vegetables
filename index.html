@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Вегетарианские и веганские рецепты | Вкусно и полезно</title>
+    <style>
+        :root {
+            --primary-color: #2e7d32;
+            --secondary-color: #4caf50;
+            --light-color: #f1f8e9;
+            --text-color: #333;
+            --border-color: #e0e0e0;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: #fff;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+        
+        header {
+            padding: 2rem 0;
+            text-align: center;
+            border-bottom: 1px solid var(--border-color);
+            margin-bottom: 2rem;
+        }
+        
+        h1 {
+            color: var(--primary-color);
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+            margin-bottom: 0.5rem;
+        }
+        
+        h2 {
+            color: var(--primary-color);
+            font-size: clamp(1.5rem, 3vw, 2rem);
+            margin: 2rem 0 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+        
+        h3 {
+            color: var(--secondary-color);
+            font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+            margin: 1.5rem 0 0.8rem;
+        }
+        
+        nav {
+            margin: 1.5rem 0;
+        }
+        
+        nav ul {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            list-style: none;
+        }
+        
+        nav a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 500;
+            padding: 0.3rem 0.5rem;
+            border-radius: 4px;
+            transition: background-color 0.2s;
+        }
+        
+        nav a:hover {
+            background-color: var(--light-color);
+        }
+        
+        main {
+            padding-bottom: 2rem;
+        }
+        
+        section {
+            margin-bottom: 3rem;
+        }
+        
+        p {
+            margin-bottom: 1rem;
+        }
+        
+        ul, ol {
+            margin: 1rem 0;
+            padding-left: 1.5rem;
+        }
+        
+        li {
+            margin-bottom: 0.5rem;
+        }
+        
+        figure {
+            margin: 1.5rem 0;
+            text-align: center;
+        }
+        
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+        
+        figcaption {
+            font-style: italic;
+            color: #666;
+            margin-top: 0.5rem;
+            font-size: 0.9rem;
+        }
+        
+        .recipe-card {
+            background-color: var(--light-color);
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 1.5rem 0;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 1.5rem 0;
+            border-top: 1px solid var(--border-color);
+            margin-top: 2rem;
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+            body {
+                padding: 0 0.8rem;
+            }
+            
+            nav ul {
+                gap: 1rem;
+            }
+            
+            .recipe-card {
+                padding: 1rem;
+            }
+            
+            h2 {
+                margin: 1.5rem 0 0.8rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            body {
+                font-size: 0.9rem;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+                gap: 0.5rem;
+            }
+            
+            .recipe-card {
+                padding: 0.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Вегетарианские и веганские рецепты</h1>
+        <p>Простые, вкусные и полезные блюда для здорового питания</p>
+        
+        <nav>
+            <ul>
+                <li><a href="#about">О вегетарианстве</a></li>
+                <li><a href="#benefits">Преимущества</a></li>
+                <li><a href="#recipes">Рецепты</a></li>
+                <li><a href="#links">Полезные ссылки</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section id="about">
+            <h2>О вегетарианском и веганском питании</h2>
+            <p>Вегетарианство — это не просто отказ от мяса, а целая философия питания, основанная на растительных продуктах. Веганство идет еще дальше, исключая все продукты животного происхождения, включая молоко, яйца и мед.</p>
+            
+            <figure>
+                <img src="vegetables.jpg" alt="Разнообразные овощи, расположенные в виде круга с надписью Vegetables">
+                <figcaption>Овощи — основа растительного питания</figcaption>
+            </figure>
+            
+            <p>Переход на растительное питание может быть постепенным и комфортным. Начните с одного вегетарианского дня в неделю и постепенно увеличивайте их количество.</p>
+        </section>
+        
+        <section id="benefits">
+            <h2>Преимущества растительного питания</h2>
+            <p>Растительная диета имеет множество преимуществ для здоровья и окружающей среды:</p>
+            
+            <ul>
+                <li>Снижение риска сердечно-сосудистых заболеваний</li>
+                <li>Нормализация веса и улучшение пищеварения</li>
+                <li>Снижение воздействия на окружающую среду</li>
+                <li>Этичное отношение к животным</li>
+            </ul>
+            
+            <h3>Сбалансированное питание</h3>
+            <p>При правильном подходе вегетарианская и веганская диеты могут обеспечить все необходимые питательные вещества. Важно включать разнообразные продукты:</p>
+            
+            <ul>
+                <li>Бобовые (чечевица, нут, фасоль) — источник белка</li>
+                <li>Цельнозерновые продукты — сложные углеводы</li>
+                <li>Орехи и семена — полезные жиры</li>
+                <li>Овощи и фрукты — витамины и клетчатка</li>
+            </ul>
+        </section>
+        
+        <section id="recipes">
+            <h2>Простые рецепты для начала</h2>
+            <p>Эти рецепты помогут вам легко приготовить вкусные и питательные блюда без продуктов животного происхождения.</p>
+            
+            <article class="recipe-card">
+                <h3>Чечевичный суп с овощами</h3>
+                
+                <figure>
+                    <img src="recepie.jpg" alt="Древний свиток с рецептом и изображением ингредиентов для чечевичного супа">
+                    <figcaption>Традиционный рецепт чечевичного супа</figcaption>
+                </figure>
+                
+                <h4>Ингредиенты:</h4>
+                <ul>
+                    <li>1 стакан красной чечевицы</li>
+                    <li>1 луковица</li>
+                    <li>2 моркови</li>
+                    <li>2 стебля сельдерея</li>
+                    <li>3 зубчика чеснока</li>
+                    <li>1 литр овощного бульона</li>
+                    <li>2 ст.л. оливкового масла</li>
+                    <li>Специи: куркума, кумин, соль, перец</li>
+                </ul>
+                
+                <h4>Приготовление:</h4>
+                <ol>
+                    <li>Лук, морковь и сельдерей мелко нарежьте.</li>
+                    <li>В кастрюле разогрейте масло, обжарьте лук до прозрачности.</li>
+                    <li>Добавьте морковь и сельдерей, готовьте 5 минут.</li>
+                    <li>Положите чечевицу, залейте бульоном и доведите до кипения.</li>
+                    <li>Добавьте специи и варите на медленном огне 20-25 минут.</li>
+                    <li>В конце добавьте измельченный чеснок и дайте супу настояться.</li>
+                </ol>
+            </article>
+            
+            <article class="recipe-card">
+                <h3>Овощной салат с нутом</h3>
+                
+                <h4>Ингредиенты:</h4>
+                <ul>
+                    <li>1 банка нута (400г)</li>
+                    <li>1 огурец</li>
+                    <li>2 помидора</li>
+                    <li>1 красная луковица</li>
+                    <li>Пучок свежей зелени (петрушка, кинза)</li>
+                    <li>Сок половины лимона</li>
+                    <li>2 ст.л. оливкового масла</li>
+                    <li>Соль, перец по вкусу</li>
+                </ul>
+                
+                <h4>Приготовление:</h4>
+                <ol>
+                    <li>Нут промойте и обсушите.</li>
+                    <li>Овощи нарежьте кубиками среднего размера.</li>
+                    <li>Лук нарежьте полукольцами.</li>
+                    <li>Смешайте все ингредиенты в большой миске.</li>
+                    <li>Заправьте лимонным соком, оливковым маслом, посолите и поперчите.</li>
+                    <li>Дайте салату настояться 15-20 минут перед подачей.</li>
+                </ol>
+            </article>
+        </section>
+        
+        <section id="links">
+            <h2>Полезные ссылки</h2>
+            <p>Для более глубокого погружения в тему растительного питания рекомендуем следующие ресурсы:</p>
+            
+            <ul>
+                <li><a href="https://vegan.ru" target="_blank">Vegan.ru — российское веганское сообщество</a></li>
+                <li><a href="https://vegetarian.ru" target="_blank">Vegetarian.ru — журнал о вегетарианстве</a></li>
+                <li><a href="https://nutritionfacts.org" target="_blank">NutritionFacts.org — научные факты о питании</a></li>
+            </ul>
+            
+            <figure>
+                <img src="rossyp.jpg" alt="Разнообразные свежие овощи, красиво разложенные на деревянной поверхности">
+                <figcaption>Свежие овощи — источник витаминов и вкуса</figcaption>
+            </figure>
+        </section>
+    </main>
+    
+    <footer>
+        <p>Приготовление пищи — это искусство, а растительное питание — возможность творить с заботой о здоровье и планете.</p>
+        <p>© 2025 Вегетарианские рецепты. Ответственное потребление — шаг к устойчивому будущему.</p>
+    </footer>
+</body>
+</html>
